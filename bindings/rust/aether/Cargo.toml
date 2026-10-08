@@ -1,0 +1,9 @@
+[package]
+name = "aether"
+version = "0.1.0"
+edition = "2021"
+description = "Safe Rust wrapper over libaether"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+aether-sys = { path = "../aether-sys" }

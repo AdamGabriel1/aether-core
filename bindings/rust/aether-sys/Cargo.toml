@@ -1,0 +1,10 @@
+[package]
+name = "aether-sys"
+version = "0.1.0"
+edition = "2021"
+description = "Raw FFI bindings to libaether"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "aether_sys"
+path = "src/lib.rs"
