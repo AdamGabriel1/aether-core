@@ -1,0 +1,3 @@
+[workspace]
+members = ["aether-sys", "aether"]
+resolver = "2"

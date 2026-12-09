@@ -1,0 +1,225 @@
+# ============================================================
+# Aether — .gitignore
+# ============================================================
+
+# ------------------------------------------------------------
+# Build do core (C / CMake)
+# ------------------------------------------------------------
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+Testing/
+install_manifest.txt
+compile_commands.json
+
+# Objetos e bibliotecas C
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exp
+*.pdb
+*.ilk
+
+# Executáveis de teste do core
+tests/aether_tests
+!tests/CMakeLists.txt
+
+# ------------------------------------------------------------
+# Rust — bindings/rust
+# ------------------------------------------------------------
+bindings/rust/target/
+**/*.rs.bk
+*.rlib
+*.rmeta
+
+# Nota: bindings/rust/Cargo.lock É commitado (workspace com binários).
+
+# ------------------------------------------------------------
+# Python — bindings/python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ------------------------------------------------------------
+# Go — bindings/go
+# ------------------------------------------------------------
+# Binários
+bindings/go/**/*.test
+bindings/go/**/*.out
+*.exe
+*.exe~
+*.out
+
+# Nota: bindings/go/go.mod e go.sum SÃO commitados.
+
+# ------------------------------------------------------------
+# Ruby — bindings/ruby
+# ------------------------------------------------------------
+*.gem
+.bundle/
+vendor/bundle/
+Gemfile.lock
+.rspec_status
+coverage/
+tmp/
+
+# ------------------------------------------------------------
+# Lua — bindings/lua
+# ------------------------------------------------------------
+luac.out
+*.luac
+
+# ------------------------------------------------------------
+# C# — bindings/csharp
+# ------------------------------------------------------------
+# Projeto de teste auto-gerado por scripts/fix-bindings*.sh
+# Se você quiser versioná-lo, remova a linha abaixo e commite
+# bindings/csharp/test/.
+bindings/csharp/test/
+
+# Caso decida versionar o teste, estas linhas cobrem artefatos:
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userprefs
+*.cache
+*.csproj.user
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.vs/
+
+# ------------------------------------------------------------
+# Java — bindings/java
+# ------------------------------------------------------------
+bindings/java/target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# ------------------------------------------------------------
+# TypeScript / Node — bindings/typescript
+# ------------------------------------------------------------
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+.eslintcache
+
+# Nota: bindings/typescript/package-lock.json É commitado.
+
+# ------------------------------------------------------------
+# IDE / Editor
+# ------------------------------------------------------------
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ------------------------------------------------------------
+# Sistema operacional
+# ------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------------------------
+# Logs e temporários
+# ------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo
+
+# ------------------------------------------------------------
+# Arquivos específicos do ambiente
+# ------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.local
+
+# ------------------------------------------------------------
+# Cache de editores de CMake
+# ------------------------------------------------------------
+.cache/
+.ccache/
